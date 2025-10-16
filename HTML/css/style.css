@@ -1,0 +1,93 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font: fantasy bold 15px;
+}
+
+h2 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font: fantasy bold 12px;
+    margin: 20px;
+}
+
+p {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font: fantasy bold 12px;
+    margin: 20px;
+    padding: 5px;
+}
+
+.flexbox {
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: end;
+    gap: 0.5em;
+
+}
+
+
+#logosite {
+    margin-right: auto;
+    margin-left: 5px;
+}
+
+.flexbox a{
+    font-family: fantasy;
+    font-size: large;
+}
+
+.flexbox a:link{
+    padding-top: 10px;
+    text-decoration: none;
+    color: white;
+}
+
+.flexbox a:visited{
+    color: rgb(255, 255, 255);
+}
+
+.Imagem {
+    padding-top: 10rem;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar {
+    color: white;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    border: 4px solid rgb(255, 255, 255);
+}
+
+.navbar ul li {
+    display: inline;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 0.5rem 1rem;
+    display: block;
+    font-family: fantasy;
+    font-size: medium;
+}
+
+.navbar ul li a:hover {
+    background-color: rgb(58, 57, 57);
+    color: white;
+    
+}
+
