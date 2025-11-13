@@ -1,0 +1,38 @@
+[
+    {
+        "image": "./assets/apple.png",
+        "name": "apple"
+    },
+    {
+        "image": "./assets/bananas.png",
+        "name": "bananas"
+    },
+    {
+        "image": "./assets/blueberry.png",
+        "name": "blueberry"
+    },
+    {
+        "image": "./assets/cherries.png",
+        "name": "cherries"
+    },
+    {
+        "image": "./assets/fruit.png",
+        "name": "fruit"
+    },
+    {
+        "image": "./assets/lemon.png",
+        "name": "lemon"
+    },
+    {
+        "image": "./assets/mango.png",
+        "name": "mango"
+    },
+    {
+        "image": "./assets/orange-juice.png",
+        "name": "orange-juice"
+    },
+    {
+        "image": "./assets/watermelon.png",
+        "name": "watermelon"
+    }
+]
